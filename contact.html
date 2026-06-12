@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact BuildPro Construction for construction estimates, project planning, residential building, commercial construction, and renovations.">
+  <title>Contact | BuildPro Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="index.html" class="logo"><span class="logo-mark">BP</span><span>BuildPro</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul id="primary-menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="contact.html">Request Quote</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Contact us</p>
+        <h1>Let’s talk about your next construction project.</h1>
+        <p>Share a few details and a BuildPro project specialist will respond within one business day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <form class="contact-form reveal" aria-label="Project inquiry form">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Jordan Smith" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="jordan@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="(555) 012-3456">
+          </div>
+          <div class="form-row">
+            <label for="service">Project type</label>
+            <select id="service" name="service">
+              <option>Residential Construction</option>
+              <option>Commercial Construction</option>
+              <option>Renovation</option>
+              <option>Project Management</option>
+            </select>
+          </div>
+          <div class="form-row full">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell us about your timeline, location, and goals." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-panel reveal">
+          <h2>BuildPro Construction</h2>
+          <div class="contact-item"><strong>Phone</strong><a href="tel:+15550148290">(555) 014-8290</a></div>
+          <div class="contact-item"><strong>Email</strong><a href="mailto:hello@buildproconstruction.com">hello@buildproconstruction.com</a></div>
+          <div class="contact-item"><strong>Address</strong><span>1280 Summit Avenue<br>Denver, CO 80202</span></div>
+          <div class="map-placeholder" aria-label="Google Maps placeholder">
+            <span>Google Maps Placeholder</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo"><span class="logo-mark">BP</span><span>BuildPro</span></a><p>Professional construction services for residential, commercial, and renovation projects.</p></div>
+      <div><h3>Company</h3><a href="about.html">About Us</a><a href="projects.html">Projects</a><a href="services.html">Services</a></div>
+      <div><h3>Contact</h3><a href="tel:+15550148290">(555) 014-8290</a><a href="mailto:hello@buildproconstruction.com">hello@buildproconstruction.com</a><span>1280 Summit Avenue, Denver, CO</span></div>
+    </div>
+    <div class="container footer-bottom"><span>&copy; 2026 BuildPro Construction. All rights reserved.</span><span>Licensed &amp; Insured</span></div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
