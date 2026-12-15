@@ -1,177 +1,270 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-AO">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BuildPro Construction delivers residential, commercial, renovation, and project management services with craftsmanship, transparency, and reliable execution.">
-  <title>BuildPro Construction | Modern Building Contractors</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vanguard Engenharia & Construção — Obras residenciais, comerciais e remodelações de alto padrão em Luanda com estimativa imediata e contacto no WhatsApp.">
+    <meta name="theme-color" content="#f4f3ef">
+    <title>Vanguard Engenharia | Construção Civil &amp; Obras Chave-na-Mão</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312151a'/%3E%3Cpath d='M16 44L32 18L48 44H39L32 32L25 44H16Z' fill='%23c47924'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Primary navigation">
-      <a href="index.html" class="logo" aria-label="BuildPro Construction home">
-        <span class="logo-mark">BP</span>
-        <span>BuildPro</span>
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-      <ul id="primary-menu" class="nav-links">
-        <li><a class="active" href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <a class="nav-cta" href="contact.html">Request Quote</a>
-    </nav>
-  </header>
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="Vanguard Engenharia">
+                <span class="brand-mark" aria-hidden="true">VG</span>
+                <span class="brand-text">
+                    <strong>Vanguard</strong>
+                    <small data-i18n="brand.sub">Engenharia · Construção</small>
+                </span>
+            </a>
 
-  <main>
-    <section class="hero">
-      <div class="hero-overlay"></div>
-      <div class="container hero-content reveal">
-        <p class="eyebrow">Trusted construction partner since 2008</p>
-        <h1>Building smarter spaces with precision, safety, and lasting value.</h1>
-        <p>BuildPro Construction helps homeowners, developers, and businesses move from plans to finished projects with clear communication and expert delivery.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="contact.html">Start Your Project</a>
-          <a class="btn btn-secondary" href="projects.html">View Our Work</a>
-        </div>
-      </div>
-    </section>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#obras" data-i18n="nav.works">Obras</a>
+                <a href="#servicos" data-i18n="nav.services">Serviços</a>
+                <a href="#orcamento" data-i18n="nav.quote">Simular Orçamento</a>
+            </nav>
 
-    <section class="section intro">
-      <div class="container split">
-        <div class="reveal">
-          <p class="eyebrow">Who we are</p>
-          <h2>Construction management and craftsmanship under one roof.</h2>
+            <div class="header-actions">
+                <select class="currency-select" data-currency-select aria-label="Moeda / Currency">
+                    <option value="AOA">Kz</option>
+                    <option value="USD">US$</option>
+                    <option value="EUR">€ EUR</option>
+                    <option value="BRL">R$ BRL</option>
+                </select>
+                <div class="lang-switch" role="group" aria-label="Idioma / Language">
+                    <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <a class="btn-header" href="#orcamento" data-i18n="header.cta">Orçamento</a>
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
         </div>
-        <div class="reveal">
-          <p>From custom homes and tenant improvements to complex renovation programs, our team brings field-tested planning, skilled trades, and accountable project leadership to every build.</p>
-          <div class="stats">
-            <div><strong>450+</strong><span>Projects completed</span></div>
-            <div><strong>98%</strong><span>Client satisfaction</span></div>
-            <div><strong>18</strong><span>Years of experience</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
+    </header>
 
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Services</p>
-          <h2>Built for every stage of your project.</h2>
-          <p>Choose a construction partner that can plan, coordinate, and deliver without losing sight of the details.</p>
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel" aria-hidden="true">
+        <div class="drawer-head">
+            <span class="brand">
+                <span class="brand-mark" aria-hidden="true">VG</span>
+                <span class="brand-text"><strong>Vanguard</strong><small data-i18n="brand.sub">Engenharia · Construção</small></span>
+            </span>
+            <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
         </div>
-        <div class="card-grid four">
-          <article class="service-card reveal">
-            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Modern residential home exterior">
-            <h3>Residential Construction</h3>
-            <p>Custom homes, additions, and high-performance living spaces built around your lifestyle.</p>
-          </article>
-          <article class="service-card reveal">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Commercial office building">
-            <h3>Commercial Construction</h3>
-            <p>Office, retail, hospitality, and mixed-use spaces delivered with schedule discipline.</p>
-          </article>
-          <article class="service-card reveal">
-            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="Renovation work on a construction site">
-            <h3>Renovation</h3>
-            <p>Thoughtful upgrades, structural improvements, and occupied-space renovations.</p>
-          </article>
-          <article class="service-card reveal">
-            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80" alt="Construction manager reviewing plans">
-            <h3>Project Management</h3>
-            <p>Budgeting, scheduling, vendor coordination, and reporting from kickoff to closeout.</p>
-          </article>
+        <nav class="drawer-nav">
+            <a href="#obras" data-drawer-close data-i18n="nav.works">Obras</a>
+            <a href="#servicos" data-drawer-close data-i18n="nav.services">Serviços</a>
+            <a href="#orcamento" data-drawer-close data-i18n="nav.quote">Simular Orçamento</a>
+        </nav>
+        <div class="drawer-foot">
+            <div class="drawer-controls">
+                <div class="lang-switch" role="group" aria-label="Idioma / Language">
+                    <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <select class="currency-select" data-currency-select aria-label="Moeda / Currency">
+                    <option value="AOA">Kz (AOA)</option>
+                    <option value="USD">US$ (USD)</option>
+                    <option value="EUR">€ (EUR)</option>
+                    <option value="BRL">R$ (BRL)</option>
+                </select>
+            </div>
+            <a class="btn btn-whatsapp btn-block" href="#orcamento" data-drawer-close data-i18n="hero.ctaPrimary">Pedir Orçamento</a>
         </div>
-      </div>
-    </section>
+    </aside>
 
-    <section class="section why">
-      <div class="container split">
-        <div class="image-stack reveal">
-          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=80" alt="Construction workers coordinating on site">
-          <div class="experience-badge"><strong>18+</strong><span>Years building with confidence</span></div>
-        </div>
-        <div class="reveal">
-          <p class="eyebrow">Why choose us</p>
-          <h2>Reliable process. Skilled teams. Results that hold up.</h2>
-          <ul class="check-list">
-            <li>Transparent estimates and milestone-based communication.</li>
-            <li>Licensed, insured, and safety-focused crews.</li>
-            <li>Proactive scheduling that keeps projects moving.</li>
-            <li>Finish quality backed by a workmanship guarantee.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <main>
+        <section class="hero">
+            <div class="hero-halo" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="pill">
+                        <span class="dot" aria-hidden="true"></span>
+                        <span data-i18n="hero.pill">Engenharia Civil · Luanda &amp; Projetos Internacionais</span>
+                    </div>
 
-    <section class="section testimonials section-light">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Testimonials</p>
-          <h2>Clients trust BuildPro to deliver.</h2>
-        </div>
-        <div class="card-grid three">
-          <blockquote class="testimonial reveal">
-            <p>“BuildPro turned a complicated renovation into a controlled, well-managed experience. The finished office exceeded our expectations.”</p>
-            <cite>Maria Ellis, Ellis & Co.</cite>
-          </blockquote>
-          <blockquote class="testimonial reveal">
-            <p>“Their team respected our timeline and our home. Every detail was handled professionally from design coordination to final walkthrough.”</p>
-            <cite>Daniel Brooks, Homeowner</cite>
-          </blockquote>
-          <blockquote class="testimonial reveal">
-            <p>“Clear reporting, clean job sites, and excellent workmanship. BuildPro is now our preferred contractor for regional projects.”</p>
-            <cite>Renee Patel, Facilities Director</cite>
-          </blockquote>
-        </div>
-      </div>
-    </section>
+                    <h1 data-i18n-html="hero.title">Engenharia rigorosa, obras entregues <em>no prazo exato.</em></h1>
 
-    <section class="cta-band">
-      <div class="container cta-content reveal">
-        <div>
-          <p class="eyebrow">Ready to build?</p>
-          <h2>Tell us what you are planning. We will help shape the path forward.</h2>
-        </div>
-        <a class="btn btn-primary" href="contact.html">Get a Free Consultation</a>
-      </div>
-    </section>
-  </main>
+                    <p class="hero-lead" data-i18n="hero.lead">
+                        Construção chave-na-mão, edifícios corporativos e remodelações arquitetónicas com fiscalização semanal e transparência total de custos.
+                    </p>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <a href="index.html" class="logo"><span class="logo-mark">BP</span><span>BuildPro</span></a>
-        <p>Professional construction services for residential, commercial, and renovation projects.</p>
-      </div>
-      <div>
-        <h3>Company</h3>
-        <a href="about.html">About Us</a>
-        <a href="projects.html">Projects</a>
-        <a href="services.html">Services</a>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <a href="tel:+15550148290">(555) 014-8290</a>
-        <a href="mailto:hello@buildproconstruction.com">hello@buildproconstruction.com</a>
-        <span>1280 Summit Avenue, Denver, CO</span>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <span>&copy; 2026 BuildPro Construction. All rights reserved.</span>
-      <span>Licensed &amp; Insured</span>
-    </div>
-  </footer>
-  <script src="assets/js/script.js"></script>
+                    <div class="hero-actions">
+                        <a class="btn btn-whatsapp" href="#orcamento">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                            <span data-i18n="hero.ctaPrimary">Simular &amp; Pedir Orçamento</span>
+                        </a>
+                        <a class="btn btn-outline" href="#obras" data-i18n="hero.ctaSecondary">Ver obras concluídas</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div><strong>48+</strong><span data-i18n="hero.m1">Obras entregues</span></div>
+                        <div><strong data-i18n="hero.m2Val">12 anos</strong><span data-i18n="hero.m2">Experiência técnica</span></div>
+                        <div><strong data-i18n="hero.m3Val">5 anos</strong><span data-i18n="hero.m3">Garantia estrutural</span></div>
+                    </div>
+                </div>
+
+                <aside class="hero-stage" aria-label="Obras em destaque">
+                    <div class="stage-card">
+                        <div class="stage-top">
+                            <span id="stage-counter">01 / 03</span>
+                            <span class="stage-badge" id="stage-badge">Residencial · Chave-na-Mão</span>
+                        </div>
+                        <div class="stage-media">
+                            <img class="stage-img is-active" id="stage-img-a" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=82" alt="Moradia moderna entregue pela Vanguard">
+                            <img class="stage-img" id="stage-img-b" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=82" alt="" aria-hidden="true">
+                            <div class="stage-scrim" aria-hidden="true"></div>
+                            <div class="stage-price-pill">
+                                <strong id="stage-price">Desde 550.000 Kz / m²</strong>
+                                <span id="stage-specs">420 m² · 10 meses</span>
+                            </div>
+                        </div>
+                        <div class="stage-info">
+                            <div>
+                                <h2 id="stage-title">Residência Horizonte Talatona</h2>
+                                <p id="stage-desc">Estrutura em betão armado, fachada ventilada e acabamentos premium chave-na-mão.</p>
+                            </div>
+                            <a class="stage-pick-btn" href="#orcamento" data-i18n="stage.btn">Simular</a>
+                        </div>
+                        <div class="stage-tabs" role="tablist" aria-label="Alternar obra">
+                            <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-stage="0">
+                                <span class="tab-dot" style="--dot:#c47924"></span><span data-i18n="stage.t0">Residencial</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="1">
+                                <span class="tab-dot" style="--dot:#1e3a5f"></span><span data-i18n="stage.t1">Corporativo</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="2">
+                                <span class="tab-dot" style="--dot:#3f6212"></span><span data-i18n="stage.t2">Remodelação</span>
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section works-section" id="obras">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow" data-i18n="works.eyebrow">Portfólio técnico</p>
+                        <h2 data-i18n-html="works.title">Qualidade visível em <em>cada estrutura.</em></h2>
+                    </div>
+                    <p class="section-sub" data-i18n="works.sub">Da fundação ao último detalhe interior, executamos obras com relatórios fotográficos semanais.</p>
+                </div>
+
+                <div class="works-grid">
+                    <article class="work-card">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Moradia Talatona" loading="lazy">
+                        <div class="work-body">
+                            <span data-i18n="works.w1Cat">Residencial · 420 m²</span>
+                            <h3 data-i18n="works.w1Title">Moradia T4 Chave-na-Mão</h3>
+                            <p data-i18n="works.w1Desc">Construção integral com piscina, domótica e eficiência térmica para o clima tropical.</p>
+                        </div>
+                    </article>
+                    <article class="work-card">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Edifício Corporativo" loading="lazy">
+                        <div class="work-body">
+                            <span data-i18n="works.w2Cat">Corporativo · 1.400 m²</span>
+                            <h3 data-i18n="works.w2Title">Torre Empresarial Ingombota</h3>
+                            <p data-i18n="works.w2Desc">Fachada envidraçada de alta performance, pisos técnicos e certificação de segurança.</p>
+                        </div>
+                    </article>
+                    <article class="work-card">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="Projeto e Fiscalização" loading="lazy">
+                        <div class="work-body">
+                            <span data-i18n="works.w3Cat">Remodelação · 280 m²</span>
+                            <h3 data-i18n="works.w3Title">Reabilitação Clínica &amp; Escritórios</h3>
+                            <p data-i18n="works.w3Desc">Renovação estrutural, elétrica, AVAC e acabamentos modernos entregues em 90 dias.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services-section" id="servicos">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow" data-i18n="srv.eyebrow">Especialidades</p>
+                        <h2 data-i18n-html="srv.title">Soluções completas de <em>engenharia civil.</em></h2>
+                    </div>
+                </div>
+                <div class="srv-grid">
+                    <article class="srv-card"><span>01</span><h3 data-i18n="srv.s1Title">Construção Chave-na-Mão</h3><p data-i18n="srv.s1Desc">Gestão completa de projeto, licenciamento, materiais, mão-de-obra e entrega final.</p></article>
+                    <article class="srv-card"><span>02</span><h3 data-i18n="srv.s2Title">Remodelações Premium</h3><p data-i18n="srv.s2Desc">Transformação de moradias, clínicas, lojas e escritórios sem dores de cabeça.</p></article>
+                    <article class="srv-card"><span>03</span><h3 data-i18n="srv.s3Title">Fiscalização &amp; Estruturas</h3><p data-i18n="srv.s3Desc">Controlo de custos, cronograma e garantia de qualidade técnica em cada etapa.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section quote-section" id="orcamento">
+            <div class="container quote-grid">
+                <div class="quote-copy">
+                    <p class="eyebrow" data-i18n="quote.eyebrow">Simulador interativo</p>
+                    <h2 data-i18n-html="quote.title">Estima a tua obra e recebe <em>proposta técnica.</em></h2>
+                    <p data-i18n="quote.lead">Ajusta o tipo de projeto e a área em m² para ver uma referência imediata na moeda escolhida e envia o pedido pronto para a nossa engenharia no WhatsApp.</p>
+
+                    <div class="estimate-box">
+                        <small data-i18n="quote.estLabel">Estimativa indicativa</small>
+                        <strong id="estimate-value">110.000.000 Kz</strong>
+                        <span id="estimate-meta">200 m² · Construção Chave-na-Mão</span>
+                    </div>
+                </div>
+
+                <form class="quote-form" id="quote-form" novalidate>
+                    <div class="field">
+                        <label for="client-name" data-i18n="form.name">O teu nome ou empresa</label>
+                        <input id="client-name" type="text" name="name" placeholder="Ex.: Eng. Paulo Domingos" data-i18n-placeholder="form.namePh" required autocomplete="name">
+                    </div>
+
+                    <div class="field">
+                        <label for="work-type" data-i18n="form.type">Tipo de obra</label>
+                        <select id="work-type" name="workType">
+                            <option value="turnkey" data-i18n="form.optTurnkey">Construção Chave-na-Mão</option>
+                            <option value="remodel" data-i18n="form.optRemodel">Remodelação Premium</option>
+                            <option value="commercial" data-i18n="form.optCommercial">Edifício / Espaço Comercial</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <div class="range-head">
+                            <label for="area-range" data-i18n="form.area">Área estimada (m²)</label>
+                            <strong id="area-display">200 m²</strong>
+                        </div>
+                        <input id="area-range" type="range" min="50" max="800" step="10" value="200">
+                    </div>
+
+                    <div class="field">
+                        <label for="work-loc" data-i18n="form.loc">Localização da obra</label>
+                        <input id="work-loc" type="text" name="location" placeholder="Ex.: Talatona, Benfica, Lisboa..." data-i18n-placeholder="form.locPh">
+                    </div>
+
+                    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+                    <button type="submit" class="btn btn-whatsapp btn-block">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                        <span data-i18n="form.submit">Enviar Estimativa no WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><strong>Vanguard Engenharia &amp; Construção</strong> · Luanda</p>
+            <span><span data-i18n="footer.by">Demo criada por</span> <a href="https://clutchjcs26.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Clutch.jcs Solutions</a> · WhatsApp +244 959 863 822</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
