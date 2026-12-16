@@ -182,6 +182,7 @@ let simType = "turnkey";
 let simArea = 280;
 let simMult = 1;
 let displayedAoa = 154000000;
+let estimatorTween = null;
 let hasInitializedLang = false;
 
 function formatPrice(aoa) { const c = CURRENCIES[currentCur]; return c.fmt(aoa * c.rate); }
@@ -209,16 +210,25 @@ function updateEstimator(animateNumber = true) {
         simMeterEl.style.width = `${pct.toFixed(1)}%`;
     }
 
+    if (estimatorTween) {
+        estimatorTween.kill();
+        estimatorTween = null;
+    }
+
     if (animateNumber && window.gsap && !reducedMotion) {
         const state = { val: displayedAoa };
-        gsap.killTweensOf(state);
-        gsap.to(state, {
+        estimatorTween = gsap.to(state, {
             val: targetAoa,
-            duration: 0.45,
+            duration: 0.36,
             ease: "power2.out",
             onUpdate: () => {
                 displayedAoa = state.val;
                 simTotalEl.textContent = formatPrice(state.val);
+            },
+            onComplete: () => {
+                displayedAoa = targetAoa;
+                simTotalEl.textContent = formatPrice(targetAoa);
+                estimatorTween = null;
             },
         });
     } else {
@@ -245,7 +255,7 @@ simAreaInput.addEventListener("input", () => { simArea = Number(simAreaInput.val
 
 const curDesktop = document.getElementById("currency-select");
 const curMobile = document.getElementById("currency-select-mobile");
-function setCurrency(cur) { if (!CURRENCIES[cur]) return; currentCur = cur; curDesktop.value = cur; curMobile.value = cur; updateEstimator(true); }
+function setCurrency(cur) { if (!CURRENCIES[cur]) return; currentCur = cur; curDesktop.value = cur; curMobile.value = cur; updateEstimator(false); }
 curDesktop.addEventListener("change", () => setCurrency(curDesktop.value));
 curMobile.addEventListener("change", () => setCurrency(curMobile.value));
 
@@ -336,6 +346,7 @@ document.querySelectorAll("[data-drawer-close]").forEach((el) => {
     });
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mobileDrawer.classList.contains("is-open")) closeDrawer(); });
+window.addEventListener("resize", () => { if (window.innerWidth > 1040 && mobileDrawer.classList.contains("is-open")) closeDrawer(); });
 
 setCurrency(currentCur);
 setLanguage(currentLang);
@@ -361,6 +372,17 @@ setLanguage(currentLang);
         if (a.hasAttribute("data-drawer-close")) return;
         a.addEventListener("click", (e) => {
             const hash = a.getAttribute("href");
+            if (hash === "#top" || hash === "#hero") {
+                e.preventDefault();
+                if (lenis) {
+                    lenis.scrollTo(0, { duration: 0.75, force: true });
+                    setTimeout(() => { if (window.scrollY > 60) window.scrollTo(0, 0); }, 850);
+                } else {
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+                history.replaceState(null, "", "#hero");
+                return;
+            }
             const target = hash && hash !== "#" ? document.querySelector(hash) : null;
             if (target) {
                 revealTargetSection(hash);
