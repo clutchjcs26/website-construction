@@ -9,22 +9,22 @@ const TRANSLATIONS = {
     pt: {
         pageTitle: "Vanguard Engenharia — Arquitetura & Construção · Luanda",
         "brand.sub": "Engenharia & Obras · Luanda",
-        "nav.works": "Obras",
         "nav.estimator": "Simulador m²",
+        "nav.phases": "Processo",
+        "nav.works": "Obras",
         "nav.quote": "Orçamento",
         "header.cta": "Simular Obra ↗",
         "header.ctaMobile": "Simular Orçamento",
-        "hero.status": "Engenharia Certificada · Luanda & Angola",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Engenharia rigorosa,</span></span><span class="mask-line"><span class="mask-inner"><em>obras entregues</em></span></span><span class="mask-line"><span class="mask-inner">no prazo e no custo.</span></span>',
-        "hero.lead": "Moradias chave-na-mão, edifícios corporativos e reabilitações técnicas com cronograma transparente, garantia estrutural de 5 anos e simulador de investimento em tempo real.",
-        "hero.ctaPrimary": "Simular Custo por m²",
-        "hero.ctaSecondary": "Ver Obras Entregues",
-        "hero.scroll": "Scroll para explorar",
-        "stage.sim": "Simular este tipo",
-        "stage.t0": "Residencial",
-        "stage.t1": "Corporativo",
-        "stage.t2": "Reabilitação",
-        "marquee.text": "<span>12 ANOS DE ENGENHARIA EM ANGOLA</span><i>✦</i><span>GARANTIA ESTRUTURAL DE 5 ANOS</span><i>✦</i><span>ORÇAMENTO FECHADO POR FASE</span><i>✦</i><span>FISCALIZAÇÃO &amp; CHAVE-NA-MÃO</span><i>✦</i>",
+        "hero.cert": "ENGENHARIA CIVIL CERTIFICADA · ISO 9001",
+        "hero.kicker": "CHAVE-NA-MÃO · ESTRUTURAS · REABILITAÇÃO",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">ENGENHARIA</span></span><span class="mask-line"><span class="mask-inner"><em>DE PRECISÃO</em></span></span><span class="mask-line"><span class="mask-inner">NO PRAZO.</span></span>',
+        "hero.lead": "Moradias de alto padrão, edifícios corporativos e reabilitações técnicas com cronograma fechado por fase e simulador imediato de custo por m².",
+        "hero.ctaPrimary": "Abrir Simulador m² →",
+        "hero.ctaSecondary": "Obras Entregues",
+        "tel.t1": "Anos de Engenharia",
+        "tel.t2": "Obras Entregues",
+        "tel.t3": "Garantia Estrutural",
+        "tel.t4": "Orçamento Fechado",
         "sim.eyebrow": "Simulador Técnico · Cálculo Instantâneo",
         "sim.title": "Estima o investimento<br><em>antes da primeira reunião.</em>",
         "sim.lead": "Ajusta a tipologia, área em m² e padrão de acabamento para veres o custo estimado em Kz, US$, € ou R$ e enviar direto à equipa técnica.",
@@ -42,7 +42,18 @@ const TRANSLATIONS = {
         "sim.warrantyLabel": "Garantia",
         "sim.warrantyVal": "5 anos",
         "sim.cta": "Levar Simulação para Proposta →",
-        "manifesto.lines": '<span>BETÃO.</span><span class="serif-line">Cálculo rigoroso.</span><span>OBRA ENTREGUE.</span>',
+        "phases.eyebrow": "Execução Controlada · 4 Etapas",
+        "phases.title": "Do terreno limpo <em>à entrega das chaves.</em>",
+        "ph.p1.t": "Projeto & Licenciamento",
+        "ph.p1.d": "Levantamento topográfico, arquitetura 3D, cálculo estrutural e mapa de quantidades fechado.",
+        "ph.p2.t": "Fundações & Estrutura",
+        "ph.p2.d": "Betão armado ensaiado em laboratório com fiscalização semanal e relatórios fotográficos.",
+        "ph.p3.t": "Especialidades & Acabamentos",
+        "ph.p3.d": "Redes elétricas, AVAC, domótica, pedra natural e carpintaria executada sob medida.",
+        "ph.p4.t": "Vistoria & Garantia 5 Anos",
+        "ph.p4.d": "Entrega formal chave-na-mão com dossiê técnico completo e cobertura estrutural de 5 anos.",
+        "works.eyebrow": "Portfólio Técnico",
+        "works.title": "Obras entregues <em>com rigor.</em>",
         "w1.tag": "01 · RESIDENCIAL · 420 M²",
         "w1.title": "Residência Horizonte Talatona",
         "w1.desc": "Chave-na-mão em betão armado, domótica integrada e piscina infinita concluída em 10 meses.",
@@ -81,22 +92,22 @@ const TRANSLATIONS = {
     en: {
         pageTitle: "Vanguard Engineering — Architecture & Civil Construction",
         "brand.sub": "Engineering & Build · Luanda",
-        "nav.works": "Projects",
         "nav.estimator": "m² Estimator",
+        "nav.phases": "Process",
+        "nav.works": "Projects",
         "nav.quote": "Proposal",
         "header.cta": "Estimate Build ↗",
         "header.ctaMobile": "Estimate Project",
-        "hero.status": "Certified Civil Engineering · Luanda & Angola",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Rigorous engineering,</span></span><span class="mask-line"><span class="mask-inner"><em>builds delivered</em></span></span><span class="mask-line"><span class="mask-inner">on time and budget.</span></span>',
-        "hero.lead": "Turnkey villas, commercial structures, and architectural renovations backed by fixed milestones, a 5-year structural warranty, and live m² budget estimation.",
-        "hero.ctaPrimary": "Estimate Cost per m²",
-        "hero.ctaSecondary": "View Delivered Works",
-        "hero.scroll": "Scroll to explore",
-        "stage.sim": "Estimate this type",
-        "stage.t0": "Residential",
-        "stage.t1": "Commercial",
-        "stage.t2": "Renovation",
-        "marquee.text": "<span>12 YEARS OF ENGINEERING IN ANGOLA</span><i>✦</i><span>5-YEAR STRUCTURAL WARRANTY</span><i>✦</i><span>MILESTONE-LOCKED BUDGETS</span><i>✦</i><span>TURNKEY &amp; SITE SUPERVISION</span><i>✦</i>",
+        "hero.cert": "CERTIFIED CIVIL ENGINEERING · ISO 9001",
+        "hero.kicker": "TURNKEY · STRUCTURES · RENOVATION",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">PRECISION</span></span><span class="mask-line"><span class="mask-inner"><em>ENGINEERING</em></span></span><span class="mask-line"><span class="mask-inner">ON TIME.</span></span>',
+        "hero.lead": "Turnkey villas, commercial structures, and technical renovations backed by locked milestones and an instant m² budget estimator.",
+        "hero.ctaPrimary": "Open m² Estimator →",
+        "hero.ctaSecondary": "Delivered Works",
+        "tel.t1": "Years Engineering",
+        "tel.t2": "Delivered Works",
+        "tel.t3": "Structural Warranty",
+        "tel.t4": "Locked Budget",
         "sim.eyebrow": "Technical Estimator · Instant Calculation",
         "sim.title": "Estimate your budget<br><em>before our first meeting.</em>",
         "sim.lead": "Adjust project type, total m², and finish standard to inspect indicative costs in Kz, US$, €, or R$ and send directly to our engineering desk.",
@@ -114,7 +125,18 @@ const TRANSLATIONS = {
         "sim.warrantyLabel": "Warranty",
         "sim.warrantyVal": "5 years",
         "sim.cta": "Attach Estimate to Proposal →",
-        "manifesto.lines": '<span>CONCRETE.</span><span class="serif-line">Exact calculation.</span><span>DELIVERED ON TIME.</span>',
+        "phases.eyebrow": "Controlled Execution · 4 Stages",
+        "phases.title": "From cleared plot <em>to key handover.</em>",
+        "ph.p1.t": "Design & Permits",
+        "ph.p1.d": "Topographic survey, 3D architecture, structural calculations, and locked bill of quantities.",
+        "ph.p2.t": "Foundations & Core",
+        "ph.p2.d": "Lab-tested reinforced concrete with weekly engineering supervision and photo logs.",
+        "ph.p3.t": "MEP & Finishes",
+        "ph.p3.d": "Electrical, HVAC, smart automation, natural stone, and bespoke architectural joinery.",
+        "ph.p4.t": "Handover & 5-Yr Warranty",
+        "ph.p4.d": "Formal turnkey inspection with complete as-built dossier and 5-year structural coverage.",
+        "works.eyebrow": "Technical Portfolio",
+        "works.title": "Works delivered <em>with rigor.</em>",
         "w1.tag": "01 · RESIDENTIAL · 420 M²",
         "w1.title": "Horizonte Residence Talatona",
         "w1.desc": "Reinforced concrete turnkey residence with smart automation and infinity pool completed in 10 months.",
@@ -152,112 +174,78 @@ const TRANSLATIONS = {
     },
 };
 
-const HERO_UNIVERSES = [
-    { type: "turnkey", word: "ESTRUTURA", edge: "#101214", center: "#3a2b15", accent: "#e59a24", glow: "rgba(229,154,36,0.34)", sqmRate: 550000, img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=82", pt: { idx: "01 / 03 — RESIDENCIAL CHAVE-NA-MÃO", badge: "Residencial · Chave-na-Mão", specs: "420 m² · 10 meses", title: "Residência Horizonte Talatona", desc: "Estrutura em betão armado, fachada ventilada e acabamentos premium chave-na-mão." }, en: { idx: "01 / 03 — TURNKEY RESIDENTIAL", badge: "Residential · Turnkey", specs: "420 m² · 10 months", title: "Horizonte Residence Talatona", desc: "Reinforced concrete structure, ventilated facade, and luxury turnkey handover." } },
-    { type: "commercial", word: "CORPORATIVO", edge: "#0c1118", center: "#1a304d", accent: "#60a5fa", glow: "rgba(96,165,250,0.3)", sqmRate: 680000, img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=82", pt: { idx: "02 / 03 — ESTRUTURA CORPORATIVA", badge: "Corporativo · Estrutura", specs: "1.400 m² · 16 meses", title: "Torre Empresarial Ingombota", desc: "Execução estrutural e fachada técnica para escritórios executivos de classe A." }, en: { idx: "02 / 03 — COMMERCIAL STRUCTURE", badge: "Commercial · Structure", specs: "1,400 m² · 16 months", title: "Ingombota Corporate Tower", desc: "Structural execution and glazed curtain wall for Class-A executive offices." } },
-    { type: "remodel", word: "PRECISÃO", edge: "#0f140d", center: "#2c3d1b", accent: "#a3e635", glow: "rgba(163,230,53,0.28)", sqmRate: 320000, img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=82", pt: { idx: "03 / 03 — REABILITAÇÃO", badge: "Remodelação · 90 dias", specs: "280 m² · Reabilitação", title: "Reabilitação de Interiores", desc: "Modernização elétrica, hidráulica e acabamentos arquitetónicos com orçamento fechado." }, en: { idx: "03 / 03 — RENOVATION", badge: "Renovation · 90 days", specs: "280 m² · Upgrade", title: "Architectural Renovation", desc: "Electrical, plumbing, HVAC, and contemporary interior finishes on a fixed budget." } },
-];
-
 const RATES = { turnkey: 550000, commercial: 680000, remodel: 320000 };
 const params = new URLSearchParams(window.location.search);
 let currentLang = params.get("lang") === "en" ? "en" : "pt";
 let currentCur = CURRENCIES[params.get("cur")?.toUpperCase()] ? params.get("cur").toUpperCase() : "AOA";
-let currentStage = 0;
 let simType = "turnkey";
 let simArea = 280;
 let simMult = 1;
-let slideSlot = "a";
-let autoTimer = null;
+let displayedAoa = 154000000;
 let hasInitializedLang = false;
 
 function formatPrice(aoa) { const c = CURRENCIES[currentCur]; return c.fmt(aoa * c.rate); }
 
-const rootEl = document.documentElement;
-const giantWordEl = document.getElementById("hero-giant-word");
-function setUniverse(idx, animate = true) {
-    currentStage = idx;
-    const u = HERO_UNIVERSES[idx];
-    const copy = u[currentLang];
-    rootEl.style.setProperty("--hero-edge", u.edge);
-    rootEl.style.setProperty("--hero-center", u.center);
-    rootEl.style.setProperty("--accent", u.accent);
-    rootEl.style.setProperty("--accent-glow", u.glow);
-
-    if (animate && giantWordEl.textContent !== u.word) {
-        giantWordEl.classList.add("is-switching");
-        setTimeout(() => { giantWordEl.textContent = u.word; giantWordEl.classList.remove("is-switching"); }, 180);
-    } else { giantWordEl.textContent = u.word; }
-
-    document.getElementById("hero-index").textContent = copy.idx;
-    document.getElementById("dossier-badge").textContent = copy.badge;
-    document.getElementById("dossier-specs").textContent = copy.specs;
-    document.getElementById("dossier-title").textContent = copy.title;
-    document.getElementById("dossier-desc").textContent = copy.desc;
-    document.getElementById("dossier-rate").textContent = `${formatPrice(u.sqmRate)} / m²`;
-
-    const cur = slideSlot === "a" ? document.getElementById("hero-slide-a") : document.getElementById("hero-slide-b");
-    const next = slideSlot === "a" ? document.getElementById("hero-slide-b") : document.getElementById("hero-slide-a");
-    if (animate && cur.src !== u.img) {
-        next.classList.remove("is-exiting", "is-active");
-        next.src = u.img; next.alt = copy.title; next.removeAttribute("aria-hidden");
-        void next.offsetWidth;
-        cur.classList.remove("is-active"); cur.classList.add("is-exiting"); cur.setAttribute("aria-hidden", "true");
-        next.classList.add("is-active");
-        slideSlot = slideSlot === "a" ? "b" : "a";
-    } else { cur.src = u.img; cur.alt = copy.title; }
-
-    document.querySelectorAll(".orb-item").forEach((b, i) => { b.classList.toggle("is-active", i === idx); b.setAttribute("aria-selected", String(i === idx)); });
-}
-function startAuto() {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    clearInterval(autoTimer);
-    autoTimer = setInterval(() => setUniverse((currentStage + 1) % HERO_UNIVERSES.length, true), 5800);
-}
-document.querySelectorAll(".orb-item").forEach((b) => b.addEventListener("click", () => { setUniverse(Number(b.dataset.stage), true); startAuto(); }));
-
-/* Live m² Estimator */
 const simAreaInput = document.getElementById("sim-area");
-function updateEstimator() {
+const simTotalEl = document.getElementById("sim-total");
+const simMeterEl = document.getElementById("sim-meter-fill");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const finePointer = window.matchMedia("(pointer: fine)").matches && !reducedMotion;
+
+function updateEstimator(animateNumber = true) {
     const dict = TRANSLATIONS[currentLang];
     const rateAoa = RATES[simType] * simMult;
-    const totalAoa = rateAoa * simArea;
+    const targetAoa = rateAoa * simArea;
     const minMo = Math.max(3, Math.round(simArea / (simType === "remodel" ? 70 : 35)));
     const maxMo = minMo + 2;
     const typeLabel = dict[`sim.${simType}`];
 
     document.getElementById("sim-area-val").textContent = `${simArea.toLocaleString("pt-PT")} m²`;
-    document.getElementById("sim-total").textContent = formatPrice(totalAoa);
     document.getElementById("sim-breakdown").textContent = `${simArea.toLocaleString("pt-PT")} m² · ${formatPrice(rateAoa)}/m²`;
     document.getElementById("sim-timeline").textContent = `${minMo}–${maxMo} ${dict.monthsLabel}`;
-    document.getElementById("attached-sim").textContent = `${typeLabel} · ${simArea} m² · ${formatPrice(totalAoa)}`;
+    document.getElementById("attached-sim").textContent = `${typeLabel} · ${simArea} m² · ${formatPrice(targetAoa)}`;
+    if (simMeterEl) {
+        const pct = Math.min(100, Math.max(10, (targetAoa / 900000000) * 100));
+        simMeterEl.style.width = `${pct.toFixed(1)}%`;
+    }
+
+    if (animateNumber && window.gsap && !reducedMotion) {
+        const state = { val: displayedAoa };
+        gsap.killTweensOf(state);
+        gsap.to(state, {
+            val: targetAoa,
+            duration: 0.45,
+            ease: "power2.out",
+            onUpdate: () => {
+                displayedAoa = state.val;
+                simTotalEl.textContent = formatPrice(state.val);
+            },
+        });
+    } else {
+        displayedAoa = targetAoa;
+        simTotalEl.textContent = formatPrice(targetAoa);
+    }
 }
 
 document.querySelectorAll("#sim-type-bar .seg-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
         simType = btn.dataset.type;
         document.querySelectorAll("#sim-type-bar .seg-btn").forEach((b) => b.classList.toggle("is-active", b === btn));
-        updateEstimator();
+        updateEstimator(true);
     });
 });
 document.querySelectorAll("#sim-finish-bar .seg-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
         simMult = Number(btn.dataset.mult);
         document.querySelectorAll("#sim-finish-bar .seg-btn").forEach((b) => b.classList.toggle("is-active", b === btn));
-        updateEstimator();
+        updateEstimator(true);
     });
 });
-simAreaInput.addEventListener("input", () => { simArea = Number(simAreaInput.value); updateEstimator(); });
-document.getElementById("dossier-sim").addEventListener("click", () => {
-    simType = HERO_UNIVERSES[currentStage].type;
-    document.querySelectorAll("#sim-type-bar .seg-btn").forEach((b) => b.classList.toggle("is-active", b.dataset.type === simType));
-    updateEstimator();
-    document.getElementById("simulador").scrollIntoView({ behavior: "smooth" });
-    revealTargetSection("#simulador");
-});
+simAreaInput.addEventListener("input", () => { simArea = Number(simAreaInput.value); updateEstimator(false); });
 
 const curDesktop = document.getElementById("currency-select");
 const curMobile = document.getElementById("currency-select-mobile");
-function setCurrency(cur) { if (!CURRENCIES[cur]) return; currentCur = cur; curDesktop.value = cur; curMobile.value = cur; setUniverse(currentStage, false); updateEstimator(); }
+function setCurrency(cur) { if (!CURRENCIES[cur]) return; currentCur = cur; curDesktop.value = cur; curMobile.value = cur; updateEstimator(true); }
 curDesktop.addEventListener("change", () => setCurrency(curDesktop.value));
 curMobile.addEventListener("change", () => setCurrency(curMobile.value));
 
@@ -272,8 +260,11 @@ function setLanguage(lang) {
     document.querySelectorAll("[data-i18n-html]").forEach((el) => { if (dict[el.dataset.i18nHtml]) el.innerHTML = dict[el.dataset.i18nHtml]; });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { if (dict[el.dataset.i18nPlaceholder]) el.setAttribute("placeholder", dict[el.dataset.i18nPlaceholder]); });
     document.querySelectorAll(".lang-btn").forEach((b) => { b.classList.toggle("is-active", b.dataset.lang === lang); b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
-    setUniverse(currentStage, false);
-    updateEstimator();
+    document.querySelectorAll("[data-suffix-en]").forEach((el) => {
+        const sfx = lang === "en" ? el.dataset.suffixEn : el.dataset.suffix;
+        el.textContent = `${el.dataset.count}${sfx}`;
+    });
+    updateEstimator(false);
     revealInView();
     hasInitializedLang = true;
 }
@@ -296,11 +287,9 @@ quoteForm.addEventListener("submit", (e) => {
 
 const progressBar = document.getElementById("scroll-progress");
 const siteHeader = document.getElementById("top");
-const giantLayer = document.getElementById("hero-giant-layer");
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const revealEls = Array.from(document.querySelectorAll(".reveal"));
 function revealInView() {
-    const threshold = window.innerHeight * 0.98;
+    const threshold = window.innerHeight * 1.02;
     revealEls.forEach((el) => { if (!el.classList.contains("is-visible") && el.getBoundingClientRect().top <= threshold) el.classList.add("is-visible"); });
 }
 function revealTargetSection(hash) {
@@ -308,56 +297,22 @@ function revealTargetSection(hash) {
     const t = document.querySelector(hash);
     if (t) {
         const limitY = t.getBoundingClientRect().top + window.scrollY + window.innerHeight;
-        revealEls.forEach((el) => {
-            const elY = el.getBoundingClientRect().top + window.scrollY;
-            if (elY <= limitY || t.contains(el)) el.classList.add("is-visible");
-        });
+        revealEls.forEach((el) => { if (el.getBoundingClientRect().top + window.scrollY <= limitY || t.contains(el)) el.classList.add("is-visible"); });
     }
     setTimeout(revealInView, 150);
-    setTimeout(revealInView, 500);
 }
 window.addEventListener("scroll", () => {
     const st = window.scrollY;
     const max = document.documentElement.scrollHeight - window.innerHeight;
     progressBar.style.width = max > 0 ? `${(st / max) * 100}%` : "0%";
     siteHeader.classList.toggle("is-scrolled", st > 24);
-    if (!reducedMotion && st < window.innerHeight * 1.2) giantLayer.style.transform = `translateY(${st * 0.15}px)`;
-    if (!reducedMotion) {
-        document.querySelectorAll("[data-parallax]").forEach((el) => {
-            const offset = (el.getBoundingClientRect().top - window.innerHeight * 0.5) * (Number(el.dataset.parallax) || 0.05);
-            el.style.transform = `translateY(${offset.toFixed(1)}px)`;
-        });
-    }
     revealInView();
 }, { passive: true });
 if ("IntersectionObserver" in window && !reducedMotion) {
     const obs = new IntersectionObserver((entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); obs.unobserve(en.target); } }), { threshold: 0.01, rootMargin: "0px 0px 40px 0px" });
     revealEls.forEach((el) => obs.observe(el));
 } else { revealEls.forEach((el) => el.classList.add("is-visible")); }
-document.querySelectorAll('a[href^="#"]').forEach((l) => l.addEventListener("click", () => revealTargetSection(l.getAttribute("href"))));
 window.addEventListener("hashchange", () => revealTargetSection(window.location.hash));
-
-const finePointer = window.matchMedia("(pointer: fine)").matches && !reducedMotion;
-const cursorEl = document.getElementById("custom-cursor");
-const cursorLabel = document.getElementById("cursor-label");
-const visualFrame = document.getElementById("visual-frame");
-if (finePointer) {
-    let cx = 0, cy = 0, tx = 0, ty = 0;
-    document.addEventListener("mousemove", (e) => { tx = e.clientX; ty = e.clientY; cursorEl.classList.add("is-visible"); });
-    document.addEventListener("mouseleave", () => cursorEl.classList.remove("is-visible"));
-    (function loop() { cx += (tx - cx) * 0.18; cy += (ty - cy) * 0.18; cursorEl.style.left = `${cx}px`; cursorEl.style.top = `${cy}px`; requestAnimationFrame(loop); })();
-    const heroEl = document.getElementById("hero");
-    heroEl.addEventListener("mousemove", (e) => { const r = heroEl.getBoundingClientRect(); visualFrame.style.transform = `translate3d(${((e.clientX - r.left) / r.width - 0.5) * -14}px, ${((e.clientY - r.top) / r.height - 0.5) * -10}px, 0)`; });
-    heroEl.addEventListener("mouseleave", () => { visualFrame.style.transform = ""; });
-    document.querySelectorAll(".magnetic").forEach((btn) => {
-        btn.addEventListener("mousemove", (e) => { const r = btn.getBoundingClientRect(); btn.style.transform = `translate(${(e.clientX - (r.left + r.width / 2)) * 0.16}px, ${(e.clientY - (r.top + r.height / 2)) * 0.16}px)`; });
-        btn.addEventListener("mouseleave", () => { btn.style.transform = ""; });
-    });
-    document.querySelectorAll("[data-cursor]").forEach((el) => {
-        el.addEventListener("mouseenter", () => { cursorLabel.textContent = el.dataset.cursor; cursorEl.classList.add("is-expanded"); });
-        el.addEventListener("mouseleave", () => { cursorEl.classList.remove("is-expanded"); cursorLabel.textContent = ""; });
-    });
-}
 
 const menuToggle = document.getElementById("menu-toggle");
 const mobileDrawer = document.getElementById("mobile-drawer");
@@ -368,9 +323,77 @@ function closeDrawer() { mobileDrawer.classList.remove("is-open"); mobileDrawer.
 menuToggle.addEventListener("click", openDrawer);
 drawerClose.addEventListener("click", closeDrawer);
 drawerBackdrop.addEventListener("click", closeDrawer);
-document.querySelectorAll("[data-drawer-close]").forEach((el) => el.addEventListener("click", closeDrawer));
+document.querySelectorAll("[data-drawer-close]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+        const href = el.getAttribute("href");
+        closeDrawer();
+        if (href && href.startsWith("#")) {
+            e.preventDefault();
+            revealTargetSection(href);
+            const target = document.querySelector(href);
+            if (target) { history.replaceState(null, "", href); requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth" })); }
+        }
+    });
+});
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mobileDrawer.classList.contains("is-open")) closeDrawer(); });
 
 setCurrency(currentCur);
 setLanguage(currentLang);
-startAuto();
+
+/* GSAP + ScrollTrigger Engineering Motion Engine */
+(function initVanguardMotion() {
+    if (reducedMotion || !window.gsap) {
+        const ph = document.getElementById("phases-line-fill");
+        if (ph) ph.style.width = "100%";
+        return;
+    }
+    gsap.registerPlugin(ScrollTrigger);
+
+    let lenis = null;
+    if (window.Lenis && finePointer) {
+        lenis = new Lenis({ duration: 1.0, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+        lenis.on("scroll", ScrollTrigger.update);
+        gsap.ticker.add((t) => lenis.raf(t * 1000));
+        gsap.ticker.lagSmoothing(0);
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        if (a.hasAttribute("data-drawer-close")) return;
+        a.addEventListener("click", (e) => {
+            const hash = a.getAttribute("href");
+            const target = hash && hash !== "#" ? document.querySelector(hash) : null;
+            if (target) {
+                revealTargetSection(hash);
+                if (lenis) { e.preventDefault(); lenis.scrollTo(target, { offset: -64, duration: 0.85 }); history.replaceState(null, "", hash); }
+            }
+        });
+    });
+
+    const phLine = document.getElementById("phases-line-fill");
+    if (phLine) {
+        gsap.to(phLine, {
+            width: "100%",
+            ease: "none",
+            scrollTrigger: { trigger: ".phases-wrap", start: "top 80%", end: "bottom 55%", scrub: 0.6 },
+        });
+    }
+
+    document.querySelectorAll("[data-count]").forEach((el) => {
+        const end = Number(el.dataset.count) || 0;
+        const obj = { n: 0 };
+        ScrollTrigger.create({
+            trigger: el,
+            start: "top 95%",
+            once: true,
+            onEnter: () => gsap.to(obj, {
+                n: end,
+                duration: 1.05,
+                ease: "power2.out",
+                onUpdate: () => {
+                    const sfx = currentLang === "en" && el.dataset.suffixEn ? el.dataset.suffixEn : (el.dataset.suffix || "");
+                    el.textContent = `${Math.round(obj.n)}${sfx}`;
+                },
+            }),
+        });
+    });
+})();
